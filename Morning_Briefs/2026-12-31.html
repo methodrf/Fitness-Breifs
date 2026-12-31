@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morning Brief — Ara Fitness — 2026-12-31</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #f7f6f3; font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; color: #1f1f1f; line-height: 1.55; }
+  .wrapper { max-width: 600px; margin: 24px auto; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 8px 24px rgba(0,0,0,0.04); }
+  .header { background: #0a0a0a; color: #ffffff; padding: 28px 32px 24px; display: flex; justify-content: space-between; align-items: flex-start; }
+  .header-left .brand { font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: #a3a3a3; margin-bottom: 6px; }
+  .header-left h1 { margin: 0 0 4px; font-size: 26px; font-weight: 500; letter-spacing: -0.5px; }
+  .header-left .meta { font-size: 13px; color: #a3a3a3; }
+  .logo { font-family: "Arial Narrow", "Helvetica Neue", Arial, sans-serif; font-weight: 700; font-size: 18px; letter-spacing: 1.5px; text-transform: uppercase; color: #ffffff; line-height: 1; margin-top: 4px; }
+  .logo span { display: block; font-size: 11px; letter-spacing: 2.5px; font-weight: 500; margin-top: 2px; opacity: 0.85; }
+  .section { padding: 28px 32px; border-bottom: 1px solid #f0eeeb; }
+  .section:last-of-type { border-bottom: none; }
+  h2 { margin: 0 0 16px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.4px; color: #737373; }
+  .score-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px; }
+  .score-value { font-size: 36px; font-weight: 500; letter-spacing: -0.8px; color: #1a1a1a; line-height: 1; }
+  .score-label { font-size: 11px; color: #737373; text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 4px; }
+  .progress-wrap { margin: 0 0 6px; }
+  .progress-label { font-size: 12px; color: #737373; margin-bottom: 8px; display: flex; justify-content: space-between; }
+  .progress-container { position: relative; height: 12px; background: #f0f0f0; border-radius: 6px; overflow: visible; }
+  .progress-fill { height: 100%; border-radius: 6px; }
+  .target-marker { position: absolute; top: -5px; bottom: -5px; width: 2px; background: #dc2626; border-radius: 1px; z-index: 2; }
+  .components { margin-top: 20px; }
+  .comp-row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; font-size: 13px; }
+  .comp-name { color: #404040; }
+  .body-text { font-size: 14px; color: #404040; margin: 16px 0 0; }
+  .target-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .target-card { background: #fafaf9; border-radius: 8px; padding: 14px 16px; }
+  .target-card .label { font-size: 11px; color: #737373; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+  .target-card .value { font-size: 18px; font-weight: 500; color: #1a1a1a; }
+  .target-card .unit { font-size: 12px; color: #737373; margin-top: 2px; }
+  .target-card.pending .value { color: #a3a3a3; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; font-weight: 600; color: #737373; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; padding: 0 0 8px; border-bottom: 1px solid #f0eeeb; }
+  td { padding: 10px 0; border-bottom: 1px solid #f7f6f3; vertical-align: top; }
+  td.day { color: #737373; width: 70px; }
+  .load-pct { font-size: 12px; }
+  .load-pct.on { color: #059669; }
+  .load-pct.under { color: #d97706; }
+  .totals { font-weight: 500; background: #fafafa; }
+  .totals td { border-bottom: none; padding: 12px 0; }
+  .footer { background: #fafafa; padding: 20px 32px; text-align: center; font-size: 12px; color: #737373; border-top: 1px solid #f0eeeb; }
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="header">
+    <div class="header-left">
+      <div class="brand">Ara Fitness</div>
+      <h1>Morning Brief</h1>
+      <div class="meta">31 December 2026 · Restart Week 13</div>
+    </div>
+    <div class="logo">ARA<span>FITNESS</span></div>
+  </div>
+
+  <div class="section">
+    <h2>Fitness Score</h2>
+    <div class="score-header">
+      <div>
+        <div class="score-label">Current</div>
+        <div class="score-value">47 <span style="font-size:18px;color:#737373;font-weight:400;">/ 100</span></div>
+      </div>
+      <div style="text-align:right;">
+        <div class="score-label">Target</div>
+        <div class="score-value" style="font-size:28px;">48</div>
+      </div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-label"><span>Restart Week 1 → Killington</span><span>Confidence 80%</span></div>
+      <div class="progress-container">
+        <div class="progress-fill" style="width: 25.9%; background: #3b82f6;"></div>
+        <div class="target-marker" style="left: 26.5%;"></div>
+      </div>
+    </div>
+    <div class="components">
+      <div class="comp-row"><span class="comp-name">Aerobic efficiency</span><span>18 / 40 &nbsp;·&nbsp; Dec 21 130 W / 120 HR remains primary; Dec 29 confounded</span></div>
+      <div class="comp-row"><span class="comp-name">Volume & consistency</span><span>14 / 25 &nbsp;·&nbsp; Week 13 has one quality bike so far</span></div>
+      <div class="comp-row"><span class="comp-name">Durability / time-on-feet</span><span>10 / 20 &nbsp;·&nbsp; Dec 27 5.70 mi / 1,089 ft at 109 avg HR</span></div>
+      <div class="comp-row"><span class="comp-name">Recovery & constraints</span><span>5 / 15 &nbsp;·&nbsp; knee settled; iliopsoas rehab underway; HRV paused</span></div>
+    </div>
+    <p class="body-text">Score holds at 47 on Thursday of Restart Week 13. No new sessions since the Tuesday 29 December bike (128 W NP, 149 avg HR), which remains discounted for efficiency scoring due to prior strenuous ladder work plus yohimbine and caffeine. Primary aerobic marker continues to be the clean Monday 21 December 130 W / 120 avg HR session. Durability rests on the corrected 27 December hike. Volume reflects the single session so far this week. Recovery remains supportive. Confidence 80%.</p>
+  </div>
+
+  <div class="section">
+    <h2>Today's Targets</h2>
+    <div class="target-grid">
+      <div class="target-card">
+        <div class="label">Bike · Working</div>
+        <div class="value">100–110 W</div>
+        <div class="unit">until HR cost improves</div>
+      </div>
+      <div class="target-card pending">
+        <div class="label">Row / Tread / Run</div>
+        <div class="value">pending</div>
+        <div class="unit">low-impact priority</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>This Week · 28 December – 3 January</h2>
+    <table>
+      <thead><tr><th>Day</th><th>Session</th><th>Working</th><th>Load</th></tr></thead>
+      <tbody>
+        <tr><td class="day">Mon 28</td><td>—</td><td>No sessions</td><td><span class="load-pct under">—</span></td></tr>
+        <tr><td class="day">Tue 29</td><td>Bike</td><td>~40 min · 128 W NP · 149 avg HR · confounded by prior work + stims</td><td><span class="load-pct on">on target power</span></td></tr>
+        <tr><td class="day">Wed 30</td><td>—</td><td>No sessions</td><td><span class="load-pct under">—</span></td></tr>
+        <tr><td class="day">Thu 31</td><td>—</td><td>No sessions yet</td><td><span class="load-pct under">—</span></td></tr>
+        <tr class="totals"><td colspan="2">Week totals</td><td>~40 min bike so far; durability markers from prior week hold</td><td class="load-pct">early week</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>Last Week · 21–27 December</h2>
+    <table>
+      <thead><tr><th>Day</th><th>Session</th><th>Working</th><th>Load</th></tr></thead>
+      <tbody>
+        <tr><td class="day">Mon 21</td><td>Bike</td><td>~35 min · 130 W NP · 120 avg HR</td><td><span class="load-pct on">on target</span></td></tr>
+        <tr><td class="day">Sat 26</td><td>Family Hike</td><td>111 min · 4.24 mi · ~590 ft · 90 avg HR · low cardiac cost</td><td><span class="load-pct on">durability</span></td></tr>
+        <tr><td class="day">Sun 27</td><td>Hike</td><td>135 min · 5.70 mi · ~1,089 ft · 109 avg HR · higher RPE than prior similar efforts</td><td><span class="load-pct on">durability</span></td></tr>
+        <tr class="totals"><td colspan="2">Week totals</td><td>~35 min quality bike + 246 min hiking with ~1,679 ft ascent</td><td class="load-pct">strong durability week</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>Notes</h2>
+    <p class="body-text">Left knee fully settled as of 13 December evening and remains ready for careful progression of impact loading. Iliopsoas irritation continues; rehab is underway. Morning HRV (Morpheus seated) tracking remains paused until training intensity meaningfully increases. Weight assumptions continue from the 5 October restart at 232.4 lb toward the 180 lb goal. Bike target remains 100–110 W working until HR cost improves further. Prioritize continued low-impact aerobic base while carefully introducing controlled impact as the knee allows. Tuesday’s elevated HR relative to power is attributed to residual work load and stimulants rather than a true efficiency regression. No new sessions processed for 30–31 December.</p>
+  </div>
+
+  <div class="footer">
+    Ara Fitness · Peter Attia-style training · Restart 5 Oct 2026 · Killington Beast 18 Sep 2027
+  </div>
+</div>
+</body>
+</html>
